@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install pytest
+        run: pip install pytest
+      - name: Compile Python sources
+        run: python3 -W error -m compileall -q scripts tests
+      - name: Run unit & security regression tests
+        run: python3 -m pytest tests/ -v
+      - name: Syntax-check frontend JS
+        run: node --check assets/portrait-atelier.js
+      - name: Validate & render synthetic demo fixture
+        run: |
+          python3 scripts/validate_profile.py \
+            --corpus examples/demo/corpus_extract.json \
+            --evidence examples/demo/evidence_pool.json \
+            --profile examples/demo/profile_analysis.json \
+            --telemetry examples/demo/telemetry.json
+          python3 scripts/render_portrait.py \
+            --telemetry examples/demo/telemetry.json \
+            --evidence examples/demo/evidence_pool.json \
+            --profile examples/demo/profile_analysis.json \
+            --output-dir /tmp/ci-demo-out
+          python3 -c '
+          from pathlib import Path
+          html = Path("/tmp/ci-demo-out/portrait.html").read_text(encoding="utf-8")
+          assert "http://" not in html and "https://" not in html, "External URL found in offline HTML!"
+          print("Offline HTML check passed:", len(html), "chars")
+          '

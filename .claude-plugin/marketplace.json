@@ -1,0 +1,22 @@
+{
+  "name": "agent-portrait",
+  "owner": {
+    "name": "rzr002",
+    "email": "rzr002@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Evidence-grounded multi-agent personal portrait (HEXACO-6 + Big Five + MBTI/Jung + optional Lacanian psychoanalysis) rendered as a hand-drawn offline HTML atelier.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-portrait",
+      "description": "Analyze your local Claude Code, Codex, Antigravity, and Orca conversation histories with anti-coding-bias shrinkage, 3-layer redaction, mandatory counter-evidence, optional Lacanian RSI topology, and a hand-drawn offline HTML portrait.",
+      "source": "./",
+      "strict": true,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}

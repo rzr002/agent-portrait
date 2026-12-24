@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-24T10:00:00Z",
+  "sources_scanned": [
+    "claude_code",
+    "codex",
+    "antigravity"
+  ],
+  "total_raw_messages": 1840,
+  "total_genuine_messages": 1286,
+  "total_sessions": 148,
+  "sample_mode": "full",
+  "date_range": {
+    "start": "2026-07-04T14:12:00Z",
+    "end": "2026-12-24T08:30:00Z",
+    "span_days": 172.8
+  },
+  "platform_counts": {
+    "claude_code": 392,
+    "codex": 448,
+    "antigravity": 446
+  },
+  "register_counts": {
+    "pure_coding": 386,
+    "architecture_debug": 232,
+    "research_learning": 128,
+    "creative_ideation": 176,
+    "collaborative_negotiation": 214,
+    "life_planning": 98,
+    "meta_reflection": 52
+  },
+  "coding_register_ratio": 0.4806,
+  "hourly_activity": [
+    74,
+    48,
+    22,
+    6,
+    2,
+    1,
+    4,
+    9,
+    18,
+    42,
+    61,
+    58,
+    36,
+    52,
+    64,
+    71,
+    68,
+    54,
+    46,
+    62,
+    88,
+    114,
+    108,
+    78
+  ],
+  "weekday_activity": [
+    172,
+    168,
+    184,
+    179,
+    165,
+    214,
+    204
+  ],
+  "late_night_ratio": 0.1182,
+  "message_length_stats": {
+    "mean": 76.4,
+    "median": 42,
+    "p90": 185,
+    "short_under_30_ratio": 0.342,
+    "long_over_200_ratio": 0.118
+  },
+  "interaction_dynamics": {
+    "question_ratio": 0.412,
+    "correction_ratio": 0.164,
+    "interruption_events": 9,
+    "multi_turn_avg_depth": 8.69
+  },
+  "top_projects": [
+    {
+      "project": "grid-type-studio",
+      "messages": 268,
+      "dominant_register": "creative_ideation"
+    },
+    {
+      "project": "raft-sandbox",
+      "messages": 234,
+      "dominant_register": "architecture_debug"
+    },
+    {
+      "project": "compass-notes",
+      "messages": 212,
+      "dominant_register": "collaborative_negotiation"
+    },
+    {
+      "project": "reading-atelier",
+      "messages": 186,
+      "dominant_register": "meta_reflection"
+    },
+    {
+      "project": "analog-darkroom",
+      "messages": 154,
+      "dominant_register": "creative_ideation"
+    },
+    {
+      "project": "sunday-essays",
+      "messages": 132,
+      "dominant_register": "life_planning"
+    },
+    {
+      "project": "ceramic-glaze-log",
+      "messages": 100,
+      "dominant_register": "life_planning"
+    }
+  ],
+  "top_signifier_candidates": [
+    {
+      "term": "边界",
+      "doc_freq": 88,
+      "lang": "zh"
+    },
+    {
+      "term": "公理",
+      "doc_freq": 72,
+      "lang": "zh"
+    },
+    {
+      "term": "质感",
+      "doc_freq": 69,
+      "lang": "zh"
+    },
+    {
+      "term": "直白",
+      "doc_freq": 64,
+      "lang": "zh"
+    },
+    {
+      "term": "脚手架",
+      "doc_freq": 58,
+      "lang": "zh"
+    },
+    {
+      "term": "反证",
+      "doc_freq": 53,
+      "lang": "zh"
+    }
+  ],
+  "sensitive_excluded": {
+    "api_key": 4,
+    "home_path": 68,
+    "email": 7,
+    "ip_address": 12,
+    "jwt": 1
+  }
+}

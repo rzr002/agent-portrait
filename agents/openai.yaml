@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Portrait"
+  short_description: "Hand-drawn, evidence-verified HEXACO/MBTI + Lacanian personal portrait from multi-agent logs"
+  default_prompt: "Use $agent-portrait to build my evidence-verified personal portrait and Lacanian reading from local Claude Code, Codex, and Antigravity logs."

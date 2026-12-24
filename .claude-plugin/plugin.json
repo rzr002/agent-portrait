@@ -1,0 +1,12 @@
+{
+  "name": "agent-portrait",
+  "description": "100% offline, evidence-verified personal portrait & Lacanian psychoanalysis skill with a hand-drawn Atelier HTML frontend (Rough.js + Rough Notation + Perfect Freehand) across Claude Code, Codex, Antigravity & Orca logs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "rzr002",
+    "email": "rzr002@users.noreply.github.com"
+  },
+  "homepage": "https://rzr002.github.io/agent-portrait/",
+  "repository": "https://github.com/rzr002/agent-portrait",
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+# Personal generated portrait outputs (NEVER commit private chat extracts!)
+my-agent-portrait/
+*-portrait-output/
+agent-portrait-output/
+demo-out/
+
+# Python / pytest / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+*.log
